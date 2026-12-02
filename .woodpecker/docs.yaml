@@ -21,7 +21,7 @@ steps:
   - name: link-validation
     image: docker.io/lycheeverse/lychee:0.24
     commands:
-      - lychee --no-progress --format detailed README.md
+      - lychee -c .lychee.toml README.md
     environment:
       GITHUB_TOKEN:
         from_secret: github_token_ro
